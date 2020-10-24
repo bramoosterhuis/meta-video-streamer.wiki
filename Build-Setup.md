@@ -1,4 +1,7 @@
-# Build setup (RPi)
+## RaspberryPi 3/4
+
+Recommended is an RPi4 because it has USB3 support so you can actually grab 1080p60 RAW video from your capture card. Otherwise, you need to switch to MJPEG.
+
 1. Create a working directory and in that a directory for meta layers e.g source
 1. Clone all needed repo's in the directory of the meta layers
     ```
@@ -22,6 +25,7 @@
     ```
 1. Setup build in  ```conf/local.conf```
     ```
+    # MACHINE = "raspberrypi3"
     MACHINE = "raspberrypi4"
     MACHINE_ESSENTIAL_EXTRA_RRECOMMENDS += "kernel-modules"
 
