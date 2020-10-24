@@ -1,1 +1,1 @@
-(c) 2020 Bram Oosterhuis
+Copyright (c) Bram Oosterhuis 2020
